@@ -25,30 +25,28 @@ SOFTWARE.
 Périmètre
 
 Cette licence couvre le travail original de ce dépôt : le firmware
-MicroPython (pico_firmware/), l'interface web (app/, hors app/faust/),
-les outils (tools/) et les fichiers de conception de la carte capteur
-(pcb/ : schéma, circuit imprimé, nomenclature). Les mêmes conditions
-s'appliquent à ces fichiers matériels : usage, copie, modification et
-distribution, y compris commerciale, à condition de conserver le présent
-avis.
+MicroPython (pico_firmware/), l'interface web (app/, hors les éléments
+tiers décrits ci-dessous), les outils (tools/) et les fichiers de
+conception de la carte capteur (pcb/ : schéma, circuit imprimé,
+nomenclature). Les mêmes conditions s'appliquent à ces fichiers
+matériels : usage, copie, modification et distribution, y compris
+commerciale, à condition de conserver le présent avis.
 
 Le projet a été réalisé par Quentin Orhant pour l'association CC Lab.
 À défaut de cession de droits, le titulaire indiqué ci-dessus est l'auteur.
 
 Composants tiers
 
-Le texte qui précède ne relicencie pas les éléments suivants. Ils restent
-soumis à leurs propres conditions, et l'attribution d'origine doit être
-conservée.
+Les éléments suivants restent soumis à leurs propres conditions. Leur
+avis de copyright et de licence d'origine doit être conservé.
 
 - app/faust/ — sources d'instruments Faust et lecteurs générés, issus
-  d'Ambient Garden et du moteur Teasynth (pac-dev) :
+  d'Ambient Garden et du moteur Teasynth, Copyright (c) 2026 Pierre Cusa,
+  publiés sous licence MIT :
   https://github.com/pac-dev/AmbientGarden
   https://github.com/pac-dev/Teasynth
-  Ces dépôts ne publient pas de fichier de licence. Les fichiers sont
-  inclus avec attribution et ne sont pas couverts par la cession MIT
-  ci-dessus. Toute redistribution de ce dossier suppose l'autorisation
-  de leur auteur.
+  (« Unless otherwise noted, all files are released under the MIT
+  license, exceptions contain licensing information in them. »)
 
 - Le circuit du capteur s'inspire du MIDI Sprout de Sam Cusumano,
   publié sous licence MIT :
